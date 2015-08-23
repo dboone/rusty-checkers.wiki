@@ -22,7 +22,7 @@ This is so much more than *just* a checkers game. Working on this project helped
 ## 20 Move Game
 Can you come up with a shorter game? Let's see it!
 
-.right[![game-play](http://imgur.com/xdaVYwv.gif)]
+<img align:"right" src="http://imgur.com/xdaVYwv.gif" alt="game play"/>
 
 ```
 g3 f4
