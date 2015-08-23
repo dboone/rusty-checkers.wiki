@@ -2,7 +2,7 @@ Welcome to the rusty-checkers wiki!
 
 ## Why write a checkers game?
 This is so much more than *just* a checkers game. Working on this project helped us learn skills that we were able to apply at our jobs. Implementing checkers provided us with several interesting challenges:
-* **Decompose board positions** (`"A3"` and `"B4"`) into row and column indices (`r: 2, c: 0`and `r: 3, c: 1`). The code in the `input` module converts the file to a column. The `input` module supports an arbitrary file, e.g. file `"AAA"` is column `702`, it knows nothing about the checkers board or whether a move is valid or out of bounds. The `input` module simply converts one or more board positions to row column indices. Because of this, the `input` module complies with the **single responsibility principle**.
+* **Decompose board positions** (`"A3"` and `"B4"`) into row and column indices (`r: 2, c: 0`and `r: 3, c: 1`). The code in the `input` module converts the file to a column. The `input` module supports arbitrary large files and rank, e.g. file `"AAA"` is column `702`. It knows nothing about the checkers board or whether a move is valid or out of bounds. The `input` module simply converts one or more board positions to row column indices. Because of this, the `input` module complies with the **single responsibility principle**.
 
 * The game currently enforces the rule that players have to make jumps if available. This requires us to **efficiently determine the available moves** for the current player in addition to determining whether or not the user provided move is valid.
 
