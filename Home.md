@@ -20,6 +20,7 @@ This is so much more than *just* a checkers game. Working on this project helped
 * Unit testing
 
 ## 20 Move Game
+Can you come up with a shorter game? Let's see it!
 ```
 g3 f4
 f6 e5
