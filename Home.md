@@ -1,7 +1,6 @@
-# rusty-checkers
 Welcome to the rusty-checkers wiki!
 
-# 20 Move Game
+### 20 Move Game
 ```
 g3 f4
 f6 e5
