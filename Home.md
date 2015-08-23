@@ -21,6 +21,9 @@ This is so much more than *just* a checkers game. Working on this project helped
 
 ## 20 Move Game
 Can you come up with a shorter game? Let's see it!
+
+![game-play](http://imgur.com/xdaVYwv.gif)
+
 ```
 g3 f4
 f6 e5
